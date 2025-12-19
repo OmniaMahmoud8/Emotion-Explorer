@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Emotion Explorer</title>
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>🌟Emotion Explorer🌟</h1>
+      <p class="subtitle">Learn about your feelings</p>
+      <p class="question">How are you feeling today?</p>
+
+      <select id="emotionSelect">
+        <option value="">-- Choose a feeling --</option>
+        <option value="happy">Happy</option>
+        <option value="sad">Sad</option>
+        <option value="angry">Angry</option>
+        <option value="anxious">Anxious</option>
+      </select>
+
+      <div class="result" id="result">
+        <img id="emotionImage" src="" alt="" />
+        <p class="explanation" id="explanation"></p>
+        <ul id="tips"></ul>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

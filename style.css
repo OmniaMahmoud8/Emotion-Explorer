@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1c2450, #9687a6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  width: 420px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(10, 9, 9, 0.2);
+  text-align: center;
+}
+
+h1 {
+  color: #1c2450;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.question {
+  font-weight: bold;
+
+  font-size: 14px;
+  margin-bottom: 20px;
+  justify-self: start;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #1c2450;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.result {
+  display: none;
+  text-align: left;
+}
+
+#emotionImage {
+  height: 250px;
+  width: 250px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  justify-content: center;
+}
+
+.explanation {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
